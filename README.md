@@ -75,3 +75,4 @@
 | 73 | [Can Place Flowers](./LeetCode/Easy/Can%20Place%20Flowers) | [LeetCode](https://leetcode.com/problems/can-place-flowers/) | Easy | 29 Nov 2026 | 09:13 pm |
 | 74 | [Lemonade Change](./LeetCode/Easy/Lemonade%20Change) | [LeetCode](https://leetcode.com/problems/lemonade-change/) | Easy | 29 Nov 2026 | 09:48 pm |
 | 75 | [Gas Station](./LeetCode/Medium/Gas%20Station) | [LeetCode](https://leetcode.com/problems/gas-station/) | Medium | 29 Nov 2026 | 09:48 pm |
+| 76 | [Minimum Cost to Move Chips to The Same Position](./LeetCode/Easy/Minimum%20Cost%20to%20Move%20Chips%20to%20The%20Same%20Position) | [LeetCode](https://leetcode.com/problems/minimum-cost-to-move-chips-to-the-same-position/) | Easy | 29 Nov 2026 | 09:48 pm |
