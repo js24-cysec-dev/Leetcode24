@@ -1,12 +1,12 @@
 {
-  "totalSolved": 67,
+  "totalSolved": 68,
   "currentStreak": 5,
   "maxStreak": 5,
   "lastSyncDate": "2026-11-29",
-  "todayCount": 8,
+  "todayCount": 9,
   "difficultyCounts": {
     "easy": 28,
-    "medium": 31,
+    "medium": 32,
     "hard": 8,
     "basic": 0
   },
@@ -77,14 +77,15 @@
     "LeetCode_Lowest_Common_Ancestor_of_a_Binary_Search_Tree": true,
     "LeetCode_Non-overlapping_Intervals": true,
     "LeetCode_Minimum_Number_of_Arrows_to_Burst_Balloons": true,
-    "LeetCode_Merge_Intervals": true
+    "LeetCode_Merge_Intervals": true,
+    "LeetCode_Minimum_Rectangles_to_Cover_Points": true
   },
   "activityHistory": {
     "2026-11-25": 14,
     "2026-11-26": 17,
     "2026-11-27": 15,
     "2026-11-28": 13,
-    "2026-11-29": 8
+    "2026-11-29": 9
   },
   "todayProblems": [
     "Search in a Binary Search Tree",
@@ -94,6 +95,7 @@
     "Lowest Common Ancestor of a Binary Search Tree",
     "Non-overlapping Intervals",
     "Minimum Number of Arrows to Burst Balloons",
-    "Merge Intervals"
+    "Merge Intervals",
+    "Minimum Rectangles to Cover Points"
   ]
 }
