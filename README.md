@@ -70,3 +70,4 @@
 | 68 | [Minimum Rectangles to Cover Points](./LeetCode/Medium/Minimum%20Rectangles%20to%20Cover%20Points) | [LeetCode](https://leetcode.com/problems/minimum-rectangles-to-cover-points/) | Medium | 29 Nov 2026 | 01:57 pm |
 | 69 | [Merge k Sorted Lists](./LeetCode/Hard/Merge%20k%20Sorted%20Lists) | [LeetCode](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | 29 Nov 2026 | 03:52 pm |
 | 70 | [Find Median from Data Stream](./LeetCode/Hard/Find%20Median%20from%20Data%20Stream) | [LeetCode](https://leetcode.com/problems/find-median-from-data-stream/) | Hard | 29 Nov 2026 | 04:13 pm |
+| 71 | [Candy](./LeetCode/Hard/Candy) | [LeetCode](https://leetcode.com/problems/candy/) | Hard | 29 Nov 2026 | 08:29 pm |
