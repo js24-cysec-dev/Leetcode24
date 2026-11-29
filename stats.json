@@ -1,11 +1,11 @@
 {
-  "totalSolved": 73,
+  "totalSolved": 74,
   "currentStreak": 5,
   "maxStreak": 5,
   "lastSyncDate": "2026-11-29",
-  "todayCount": 14,
+  "todayCount": 15,
   "difficultyCounts": {
-    "easy": 29,
+    "easy": 30,
     "medium": 33,
     "hard": 11,
     "basic": 0
@@ -83,14 +83,15 @@
     "LeetCode_Find_Median_from_Data_Stream": true,
     "LeetCode_Candy": true,
     "LeetCode_Queue_Reconstruction_by_Height": true,
-    "LeetCode_Can_Place_Flowers": true
+    "LeetCode_Can_Place_Flowers": true,
+    "LeetCode_Lemonade_Change": true
   },
   "activityHistory": {
     "2026-11-25": 14,
     "2026-11-26": 17,
     "2026-11-27": 15,
     "2026-11-28": 13,
-    "2026-11-29": 14
+    "2026-11-29": 15
   },
   "todayProblems": [
     "Search in a Binary Search Tree",
@@ -106,6 +107,7 @@
     "Find Median from Data Stream",
     "Candy",
     "Queue Reconstruction by Height",
-    "Can Place Flowers"
+    "Can Place Flowers",
+    "Lemonade Change"
   ]
 }
