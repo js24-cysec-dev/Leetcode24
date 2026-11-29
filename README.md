@@ -71,3 +71,4 @@
 | 69 | [Merge k Sorted Lists](./LeetCode/Hard/Merge%20k%20Sorted%20Lists) | [LeetCode](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | 29 Nov 2026 | 03:52 pm |
 | 70 | [Find Median from Data Stream](./LeetCode/Hard/Find%20Median%20from%20Data%20Stream) | [LeetCode](https://leetcode.com/problems/find-median-from-data-stream/) | Hard | 29 Nov 2026 | 04:13 pm |
 | 71 | [Candy](./LeetCode/Hard/Candy) | [LeetCode](https://leetcode.com/problems/candy/) | Hard | 29 Nov 2026 | 08:29 pm |
+| 72 | [Queue Reconstruction by Height](./LeetCode/Medium/Queue%20Reconstruction%20by%20Height) | [LeetCode](https://leetcode.com/problems/queue-reconstruction-by-height/) | Medium | 29 Nov 2026 | 08:44 pm |
