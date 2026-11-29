@@ -1,13 +1,13 @@
 {
-  "totalSolved": 69,
+  "totalSolved": 70,
   "currentStreak": 5,
   "maxStreak": 5,
   "lastSyncDate": "2026-11-29",
-  "todayCount": 10,
+  "todayCount": 11,
   "difficultyCounts": {
     "easy": 28,
     "medium": 32,
-    "hard": 9,
+    "hard": 10,
     "basic": 0
   },
   "syncedProblems": {
@@ -79,14 +79,15 @@
     "LeetCode_Minimum_Number_of_Arrows_to_Burst_Balloons": true,
     "LeetCode_Merge_Intervals": true,
     "LeetCode_Minimum_Rectangles_to_Cover_Points": true,
-    "LeetCode_Merge_k_Sorted_Lists": true
+    "LeetCode_Merge_k_Sorted_Lists": true,
+    "LeetCode_Find_Median_from_Data_Stream": true
   },
   "activityHistory": {
     "2026-11-25": 14,
     "2026-11-26": 17,
     "2026-11-27": 15,
     "2026-11-28": 13,
-    "2026-11-29": 10
+    "2026-11-29": 11
   },
   "todayProblems": [
     "Search in a Binary Search Tree",
@@ -98,6 +99,7 @@
     "Minimum Number of Arrows to Burst Balloons",
     "Merge Intervals",
     "Minimum Rectangles to Cover Points",
-    "Merge k Sorted Lists"
+    "Merge k Sorted Lists",
+    "Find Median from Data Stream"
   ]
 }
