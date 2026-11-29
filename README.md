@@ -64,3 +64,4 @@
 | 62 | [Range Sum of BST](./LeetCode/Easy/Range%20Sum%20of%20BST) | [LeetCode](https://leetcode.com/problems/range-sum-of-bst/) | Easy | 29 Nov 2026 | 08:55 am |
 | 63 | [Convert Sorted Array to Binary Search Tree](./LeetCode/Easy/Convert%20Sorted%20Array%20to%20Binary%20Search%20Tree) | [LeetCode](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/) | Easy | 29 Nov 2026 | 08:57 am |
 | 64 | [Lowest Common Ancestor of a Binary Search Tree](./LeetCode/Medium/Lowest%20Common%20Ancestor%20of%20a%20Binary%20Search%20Tree) | [LeetCode](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | Medium | 29 Nov 2026 | 08:58 am |
+| 65 | [Non-overlapping Intervals](./LeetCode/Medium/Non-overlapping%20Intervals) | [LeetCode](https://leetcode.com/problems/non-overlapping-intervals/) | Medium | 29 Nov 2026 | 11:42 am |

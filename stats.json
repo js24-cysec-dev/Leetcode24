@@ -1,12 +1,12 @@
 {
-  "totalSolved": 64,
+  "totalSolved": 65,
   "currentStreak": 5,
   "maxStreak": 5,
   "lastSyncDate": "2026-11-29",
-  "todayCount": 5,
+  "todayCount": 6,
   "difficultyCounts": {
     "easy": 28,
-    "medium": 28,
+    "medium": 29,
     "hard": 8,
     "basic": 0
   },
@@ -74,20 +74,22 @@
     "LeetCode_Delete_Node_in_a_BST": true,
     "LeetCode_Range_Sum_of_BST": true,
     "LeetCode_Convert_Sorted_Array_to_Binary_Search_Tree": true,
-    "LeetCode_Lowest_Common_Ancestor_of_a_Binary_Search_Tree": true
+    "LeetCode_Lowest_Common_Ancestor_of_a_Binary_Search_Tree": true,
+    "LeetCode_Non-overlapping_Intervals": true
   },
   "activityHistory": {
     "2026-11-25": 14,
     "2026-11-26": 17,
     "2026-11-27": 15,
     "2026-11-28": 13,
-    "2026-11-29": 5
+    "2026-11-29": 6
   },
   "todayProblems": [
     "Search in a Binary Search Tree",
     "Delete Node in a BST",
     "Range Sum of BST",
     "Convert Sorted Array to Binary Search Tree",
-    "Lowest Common Ancestor of a Binary Search Tree"
+    "Lowest Common Ancestor of a Binary Search Tree",
+    "Non-overlapping Intervals"
   ]
 }
