@@ -74,3 +74,4 @@
 | 72 | [Queue Reconstruction by Height](./LeetCode/Medium/Queue%20Reconstruction%20by%20Height) | [LeetCode](https://leetcode.com/problems/queue-reconstruction-by-height/) | Medium | 29 Nov 2026 | 08:44 pm |
 | 73 | [Can Place Flowers](./LeetCode/Easy/Can%20Place%20Flowers) | [LeetCode](https://leetcode.com/problems/can-place-flowers/) | Easy | 29 Nov 2026 | 09:13 pm |
 | 74 | [Lemonade Change](./LeetCode/Easy/Lemonade%20Change) | [LeetCode](https://leetcode.com/problems/lemonade-change/) | Easy | 29 Nov 2026 | 09:48 pm |
+| 75 | [Gas Station](./LeetCode/Medium/Gas%20Station) | [LeetCode](https://leetcode.com/problems/gas-station/) | Medium | 29 Nov 2026 | 09:48 pm |
