@@ -68,3 +68,4 @@
 | 66 | [Minimum Number of Arrows to Burst Balloons](./LeetCode/Medium/Minimum%20Number%20of%20Arrows%20to%20Burst%20Balloons) | [LeetCode](https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/) | Medium | 29 Nov 2026 | 01:08 pm |
 | 67 | [Merge Intervals](./LeetCode/Medium/Merge%20Intervals) | [LeetCode](https://leetcode.com/problems/merge-intervals/) | Medium | 29 Nov 2026 | 01:40 pm |
 | 68 | [Minimum Rectangles to Cover Points](./LeetCode/Medium/Minimum%20Rectangles%20to%20Cover%20Points) | [LeetCode](https://leetcode.com/problems/minimum-rectangles-to-cover-points/) | Medium | 29 Nov 2026 | 01:57 pm |
+| 69 | [Merge k Sorted Lists](./LeetCode/Hard/Merge%20k%20Sorted%20Lists) | [LeetCode](https://leetcode.com/problems/merge-k-sorted-lists/) | Hard | 29 Nov 2026 | 03:52 pm |
