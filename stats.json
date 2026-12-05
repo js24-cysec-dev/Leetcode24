@@ -1,13 +1,13 @@
 {
-  "totalSolved": 78,
+  "totalSolved": 79,
   "currentStreak": 1,
   "maxStreak": 6,
   "lastSyncDate": "2026-12-05",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 32,
     "medium": 35,
-    "hard": 11,
+    "hard": 12,
     "basic": 0
   },
   "syncedProblems": {
@@ -88,7 +88,8 @@
     "LeetCode_Gas_Station": true,
     "LeetCode_Minimum_Cost_to_Move_Chips_to_The_Same_Position": true,
     "LeetCode_Maximum_Units_on_a_Truck": true,
-    "LeetCode_Boats_to_Save_People": true
+    "LeetCode_Boats_to_Save_People": true,
+    "LeetCode_Put_Marbles_in_Bags": true
   },
   "activityHistory": {
     "2026-11-25": 14,
@@ -97,9 +98,10 @@
     "2026-11-28": 13,
     "2026-11-29": 17,
     "2026-11-30": 1,
-    "2026-12-05": 1
+    "2026-12-05": 2
   },
   "todayProblems": [
-    "Boats to Save People"
+    "Boats to Save People",
+    "Put Marbles in Bags"
   ]
 }
