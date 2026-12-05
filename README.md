@@ -77,3 +77,4 @@
 | 75 | [Gas Station](./LeetCode/Medium/Gas%20Station) | [LeetCode](https://leetcode.com/problems/gas-station/) | Medium | 29 Nov 2026 | 09:48 pm |
 | 76 | [Minimum Cost to Move Chips to The Same Position](./LeetCode/Easy/Minimum%20Cost%20to%20Move%20Chips%20to%20The%20Same%20Position) | [LeetCode](https://leetcode.com/problems/minimum-cost-to-move-chips-to-the-same-position/) | Easy | 29 Nov 2026 | 09:48 pm |
 | 77 | [Maximum Units on a Truck](./LeetCode/Easy/Maximum%20Units%20on%20a%20Truck) | [LeetCode](https://leetcode.com/problems/maximum-units-on-a-truck/) | Easy | 30 Nov 2026 | 08:54 pm |
+| 78 | [Boats to Save People](./LeetCode/Medium/Boats%20to%20Save%20People) | [LeetCode](https://leetcode.com/problems/boats-to-save-people/) | Medium | 05 Dec 2026 | 10:44 am |
