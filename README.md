@@ -80,3 +80,4 @@
 | 78 | [Boats to Save People](./LeetCode/Medium/Boats%20to%20Save%20People) | [LeetCode](https://leetcode.com/problems/boats-to-save-people/) | Medium | 05 Dec 2026 | 10:44 am |
 | 79 | [Put Marbles in Bags](./LeetCode/Hard/Put%20Marbles%20in%20Bags) | [LeetCode](https://leetcode.com/problems/put-marbles-in-bags/) | Hard | 05 Dec 2026 | 11:18 am |
 | 80 | [Furthest Building You Can Reach](./LeetCode/Medium/Furthest%20Building%20You%20Can%20Reach) | [LeetCode](https://leetcode.com/problems/furthest-building-you-can-reach/) | Medium | 09 Dec 2026 | 08:35 pm |
+| 81 | [Customers Who Never Order](./LeetCode/Easy/Customers%20Who%20Never%20Order) | [LeetCode](https://leetcode.com/problems/customers-who-never-order/) | Easy | 14 Dec 2026 | 07:18 pm |
