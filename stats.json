@@ -1,12 +1,12 @@
 {
-  "totalSolved": 86,
+  "totalSolved": 87,
   "currentStreak": 2,
   "maxStreak": 6,
   "lastSyncDate": "2026-12-15",
-  "todayCount": 5,
+  "todayCount": 6,
   "difficultyCounts": {
     "easy": 37,
-    "medium": 37,
+    "medium": 38,
     "hard": 12,
     "basic": 0
   },
@@ -96,7 +96,8 @@
     "LeetCode_Climbing_Stairs": true,
     "LeetCode_N-th_Tribonacci_Number": true,
     "LeetCode_Min_Cost_Climbing_Stairs": true,
-    "LeetCode_House_Robber": true
+    "LeetCode_House_Robber": true,
+    "LeetCode_House_Robber_II": true
   },
   "activityHistory": {
     "2026-11-25": 14,
@@ -108,13 +109,14 @@
     "2026-12-05": 2,
     "2026-12-09": 1,
     "2026-12-14": 1,
-    "2026-12-15": 5
+    "2026-12-15": 6
   },
   "todayProblems": [
     "Invalid Tweets",
     "Climbing Stairs",
     "N-th Tribonacci Number",
     "Min Cost Climbing Stairs",
-    "House Robber"
+    "House Robber",
+    "House Robber II"
   ]
 }
