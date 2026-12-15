@@ -83,3 +83,4 @@
 | 81 | [Customers Who Never Order](./LeetCode/Easy/Customers%20Who%20Never%20Order) | [LeetCode](https://leetcode.com/problems/customers-who-never-order/) | Easy | 14 Dec 2026 | 07:18 pm |
 | 82 | [Invalid Tweets](./LeetCode/Easy/Invalid%20Tweets) | [LeetCode](https://leetcode.com/problems/invalid-tweets/) | Easy | 15 Dec 2026 | 08:11 am |
 | 83 | [Climbing Stairs](./LeetCode/Easy/Climbing%20Stairs) | [LeetCode](https://leetcode.com/problems/climbing-stairs/) | Easy | 15 Dec 2026 | 09:39 am |
+| 84 | [N-th Tribonacci Number](./LeetCode/Easy/N-th%20Tribonacci%20Number) | [LeetCode](https://leetcode.com/problems/n-th-tribonacci-number/) | Easy | 15 Dec 2026 | 10:25 am |
