@@ -1,11 +1,11 @@
 {
-  "totalSolved": 84,
+  "totalSolved": 85,
   "currentStreak": 2,
   "maxStreak": 6,
   "lastSyncDate": "2026-12-15",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
-    "easy": 36,
+    "easy": 37,
     "medium": 36,
     "hard": 12,
     "basic": 0
@@ -94,7 +94,8 @@
     "LeetCode_Customers_Who_Never_Order": true,
     "LeetCode_Invalid_Tweets": true,
     "LeetCode_Climbing_Stairs": true,
-    "LeetCode_N-th_Tribonacci_Number": true
+    "LeetCode_N-th_Tribonacci_Number": true,
+    "LeetCode_Min_Cost_Climbing_Stairs": true
   },
   "activityHistory": {
     "2026-11-25": 14,
@@ -106,11 +107,12 @@
     "2026-12-05": 2,
     "2026-12-09": 1,
     "2026-12-14": 1,
-    "2026-12-15": 3
+    "2026-12-15": 4
   },
   "todayProblems": [
     "Invalid Tweets",
     "Climbing Stairs",
-    "N-th Tribonacci Number"
+    "N-th Tribonacci Number",
+    "Min Cost Climbing Stairs"
   ]
 }
