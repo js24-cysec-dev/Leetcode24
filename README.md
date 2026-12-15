@@ -82,3 +82,4 @@
 | 80 | [Furthest Building You Can Reach](./LeetCode/Medium/Furthest%20Building%20You%20Can%20Reach) | [LeetCode](https://leetcode.com/problems/furthest-building-you-can-reach/) | Medium | 09 Dec 2026 | 08:35 pm |
 | 81 | [Customers Who Never Order](./LeetCode/Easy/Customers%20Who%20Never%20Order) | [LeetCode](https://leetcode.com/problems/customers-who-never-order/) | Easy | 14 Dec 2026 | 07:18 pm |
 | 82 | [Invalid Tweets](./LeetCode/Easy/Invalid%20Tweets) | [LeetCode](https://leetcode.com/problems/invalid-tweets/) | Easy | 15 Dec 2026 | 08:11 am |
+| 83 | [Climbing Stairs](./LeetCode/Easy/Climbing%20Stairs) | [LeetCode](https://leetcode.com/problems/climbing-stairs/) | Easy | 15 Dec 2026 | 09:39 am |

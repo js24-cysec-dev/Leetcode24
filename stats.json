@@ -1,11 +1,11 @@
 {
-  "totalSolved": 82,
+  "totalSolved": 83,
   "currentStreak": 2,
   "maxStreak": 6,
   "lastSyncDate": "2026-12-15",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
-    "easy": 34,
+    "easy": 35,
     "medium": 36,
     "hard": 12,
     "basic": 0
@@ -92,7 +92,8 @@
     "LeetCode_Put_Marbles_in_Bags": true,
     "LeetCode_Furthest_Building_You_Can_Reach": true,
     "LeetCode_Customers_Who_Never_Order": true,
-    "LeetCode_Invalid_Tweets": true
+    "LeetCode_Invalid_Tweets": true,
+    "LeetCode_Climbing_Stairs": true
   },
   "activityHistory": {
     "2026-11-25": 14,
@@ -104,9 +105,10 @@
     "2026-12-05": 2,
     "2026-12-09": 1,
     "2026-12-14": 1,
-    "2026-12-15": 1
+    "2026-12-15": 2
   },
   "todayProblems": [
-    "Invalid Tweets"
+    "Invalid Tweets",
+    "Climbing Stairs"
   ]
 }
