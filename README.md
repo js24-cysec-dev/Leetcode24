@@ -88,3 +88,4 @@
 | 86 | [House Robber](./LeetCode/Medium/House%20Robber) | [LeetCode](https://leetcode.com/problems/house-robber/) | Medium | 15 Dec 2026 | 01:44 pm |
 | 87 | [House Robber II](./LeetCode/Medium/House%20Robber%20II) | [LeetCode](https://leetcode.com/problems/house-robber-ii/) | Medium | 15 Dec 2026 | 02:24 pm |
 | 88 | [Coin Change](./LeetCode/Medium/Coin%20Change) | [LeetCode](https://leetcode.com/problems/coin-change/) | Medium | 15 Dec 2026 | 03:16 pm |
+| 89 | [Regular Expression Matching](./LeetCode/Hard/Regular%20Expression%20Matching) | [LeetCode](https://leetcode.com/problems/regular-expression-matching/) | Hard | 15 Dec 2026 | 09:08 pm |
