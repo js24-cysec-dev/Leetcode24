@@ -1,12 +1,12 @@
 {
-  "totalSolved": 91,
+  "totalSolved": 92,
   "currentStreak": 3,
   "maxStreak": 6,
   "lastSyncDate": "2026-12-16",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 37,
-    "medium": 41,
+    "medium": 42,
     "hard": 13,
     "basic": 0
   },
@@ -101,7 +101,8 @@
     "LeetCode_Coin_Change": true,
     "LeetCode_Regular_Expression_Matching": true,
     "GeeksForGeeks_Rod_Cutting": true,
-    "LeetCode_Decode_Ways": true
+    "LeetCode_Decode_Ways": true,
+    "LeetCode_Push_Dominoes": true
   },
   "activityHistory": {
     "2026-11-25": 14,
@@ -114,10 +115,11 @@
     "2026-12-09": 1,
     "2026-12-14": 1,
     "2026-12-15": 8,
-    "2026-12-16": 2
+    "2026-12-16": 3
   },
   "todayProblems": [
     "Rod Cutting",
-    "Decode Ways"
+    "Decode Ways",
+    "Push Dominoes"
   ]
 }
