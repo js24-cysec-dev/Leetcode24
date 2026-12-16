@@ -94,3 +94,4 @@
 | 92 | [Push Dominoes](./LeetCode/Medium/Push%20Dominoes) | [LeetCode](https://leetcode.com/problems/push-dominoes/) | Medium | 16 Dec 2026 | 11:30 am |
 | 93 | [Longest Increasing Subsequence](./LeetCode/Medium/Longest%20Increasing%20Subsequence) | [LeetCode](https://leetcode.com/problems/longest-increasing-subsequence/) | Medium | 16 Dec 2026 | 01:29 pm |
 | 94 | [Number of Longest Increasing Subsequence](./LeetCode/Medium/Number%20of%20Longest%20Increasing%20Subsequence) | [LeetCode](https://leetcode.com/problems/number-of-longest-increasing-subsequence/) | Medium | 16 Dec 2026 | 03:01 pm |
+| 95 | [Unique Paths](./LeetCode/Medium/Unique%20Paths) | [LeetCode](https://leetcode.com/problems/unique-paths/) | Medium | 16 Dec 2026 | 03:26 pm |
