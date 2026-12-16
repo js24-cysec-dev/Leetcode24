@@ -92,3 +92,4 @@
 | 90 | [Rod Cutting](./GeeksForGeeks/Medium/Rod%20Cutting) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/rod-cutting0840/1) | Medium | 16 Dec 2026 | 08:58 am |
 | 91 | [Decode Ways](./LeetCode/Medium/Decode%20Ways) | [LeetCode](https://leetcode.com/problems/decode-ways/) | Medium | 16 Dec 2026 | 10:23 am |
 | 92 | [Push Dominoes](./LeetCode/Medium/Push%20Dominoes) | [LeetCode](https://leetcode.com/problems/push-dominoes/) | Medium | 16 Dec 2026 | 11:30 am |
+| 93 | [Longest Increasing Subsequence](./LeetCode/Medium/Longest%20Increasing%20Subsequence) | [LeetCode](https://leetcode.com/problems/longest-increasing-subsequence/) | Medium | 16 Dec 2026 | 01:29 pm |
