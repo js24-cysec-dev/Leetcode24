@@ -90,3 +90,4 @@
 | 88 | [Coin Change](./LeetCode/Medium/Coin%20Change) | [LeetCode](https://leetcode.com/problems/coin-change/) | Medium | 15 Dec 2026 | 03:16 pm |
 | 89 | [Regular Expression Matching](./LeetCode/Hard/Regular%20Expression%20Matching) | [LeetCode](https://leetcode.com/problems/regular-expression-matching/) | Hard | 15 Dec 2026 | 09:08 pm |
 | 90 | [Rod Cutting](./GeeksForGeeks/Medium/Rod%20Cutting) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/rod-cutting0840/1) | Medium | 16 Dec 2026 | 08:58 am |
+| 91 | [Decode Ways](./LeetCode/Medium/Decode%20Ways) | [LeetCode](https://leetcode.com/problems/decode-ways/) | Medium | 16 Dec 2026 | 10:23 am |
