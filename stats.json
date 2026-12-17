@@ -1,13 +1,13 @@
 {
-  "totalSolved": 106,
+  "totalSolved": 107,
   "currentStreak": 4,
   "maxStreak": 6,
   "lastSyncDate": "2026-12-17",
-  "todayCount": 11,
+  "todayCount": 12,
   "difficultyCounts": {
     "easy": 39,
     "medium": 53,
-    "hard": 14,
+    "hard": 15,
     "basic": 0
   },
   "syncedProblems": {
@@ -116,7 +116,8 @@
     "LeetCode_Shortest_Common_Supersequence_": true,
     "LeetCode_Edit_Distance": true,
     "LeetCode_Maximal_Square": true,
-    "LeetCode_Count_Square_Submatrices_with_All_Ones": true
+    "LeetCode_Count_Square_Submatrices_with_All_Ones": true,
+    "LeetCode_Number_of_Ways_to_Earn_Points": true
   },
   "activityHistory": {
     "2026-11-25": 14,
@@ -130,7 +131,7 @@
     "2026-12-14": 1,
     "2026-12-15": 8,
     "2026-12-16": 6,
-    "2026-12-17": 11
+    "2026-12-17": 12
   },
   "todayProblems": [
     "Unique Paths II",
@@ -143,6 +144,7 @@
     "Shortest Common Supersequence ",
     "Edit Distance",
     "Maximal Square",
-    "Count Square Submatrices with All Ones"
+    "Count Square Submatrices with All Ones",
+    "Number of Ways to Earn Points"
   ]
 }

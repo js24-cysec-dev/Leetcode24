@@ -106,3 +106,4 @@
 | 104 | [Edit Distance](./LeetCode/Medium/Edit%20Distance) | [LeetCode](https://leetcode.com/problems/edit-distance/) | Medium | 17 Dec 2026 | 01:28 pm |
 | 105 | [Maximal Square](./LeetCode/Medium/Maximal%20Square) | [LeetCode](https://leetcode.com/problems/maximal-square/) | Medium | 17 Dec 2026 | 02:19 pm |
 | 106 | [Count Square Submatrices with All Ones](./LeetCode/Medium/Count%20Square%20Submatrices%20with%20All%20Ones) | [LeetCode](https://leetcode.com/problems/count-square-submatrices-with-all-ones/) | Medium | 17 Dec 2026 | 02:36 pm |
+| 107 | [Number of Ways to Earn Points](./LeetCode/Hard/Number%20of%20Ways%20to%20Earn%20Points) | [LeetCode](https://leetcode.com/problems/number-of-ways-to-earn-points/) | Hard | 17 Dec 2026 | 08:06 pm |
