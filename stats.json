@@ -1,12 +1,12 @@
 {
-  "totalSolved": 95,
-  "currentStreak": 3,
+  "totalSolved": 96,
+  "currentStreak": 4,
   "maxStreak": 6,
-  "lastSyncDate": "2026-12-16",
-  "todayCount": 6,
+  "lastSyncDate": "2026-12-17",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 37,
-    "medium": 45,
+    "medium": 46,
     "hard": 13,
     "basic": 0
   },
@@ -105,7 +105,8 @@
     "LeetCode_Push_Dominoes": true,
     "LeetCode_Longest_Increasing_Subsequence": true,
     "LeetCode_Number_of_Longest_Increasing_Subsequence": true,
-    "LeetCode_Unique_Paths": true
+    "LeetCode_Unique_Paths": true,
+    "LeetCode_Unique_Paths_II": true
   },
   "activityHistory": {
     "2026-11-25": 14,
@@ -118,14 +119,10 @@
     "2026-12-09": 1,
     "2026-12-14": 1,
     "2026-12-15": 8,
-    "2026-12-16": 6
+    "2026-12-16": 6,
+    "2026-12-17": 1
   },
   "todayProblems": [
-    "Rod Cutting",
-    "Decode Ways",
-    "Push Dominoes",
-    "Longest Increasing Subsequence",
-    "Number of Longest Increasing Subsequence",
-    "Unique Paths"
+    "Unique Paths II"
   ]
 }
