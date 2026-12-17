@@ -100,3 +100,4 @@
 | 98 | [Is Subsequence](./LeetCode/Easy/Is%20Subsequence) | [LeetCode](https://leetcode.com/problems/is-subsequence/) | Easy | 17 Dec 2026 | 09:23 am |
 | 99 | [Maximum Length of Repeated Subarray](./LeetCode/Medium/Maximum%20Length%20of%20Repeated%20Subarray) | [LeetCode](https://leetcode.com/problems/maximum-length-of-repeated-subarray/) | Medium | 17 Dec 2026 | 09:56 am |
 | 100 | [Word Break](./LeetCode/Medium/Word%20Break) | [LeetCode](https://leetcode.com/problems/word-break/) | Medium | 17 Dec 2026 | 10:00 am |
+| 101 | [Tenth Line](./LeetCode/Easy/Tenth%20Line) | [LeetCode](https://leetcode.com/problems/tenth-line/) | Easy | 17 Dec 2026 | 10:02 am |
