@@ -104,3 +104,4 @@
 | 102 | [Longest Common Subsequence](./LeetCode/Medium/Longest%20Common%20Subsequence) | [LeetCode](https://leetcode.com/problems/longest-common-subsequence/) | Medium | 17 Dec 2026 | 10:33 am |
 | 103 | [Shortest Common Supersequence ](./LeetCode/Hard/Shortest%20Common%20Supersequence%20) | [LeetCode](https://leetcode.com/problems/shortest-common-supersequence/) | Hard | 17 Dec 2026 | 11:54 am |
 | 104 | [Edit Distance](./LeetCode/Medium/Edit%20Distance) | [LeetCode](https://leetcode.com/problems/edit-distance/) | Medium | 17 Dec 2026 | 01:28 pm |
+| 105 | [Maximal Square](./LeetCode/Medium/Maximal%20Square) | [LeetCode](https://leetcode.com/problems/maximal-square/) | Medium | 17 Dec 2026 | 02:19 pm |
