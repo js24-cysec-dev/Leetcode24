@@ -102,3 +102,4 @@
 | 100 | [Word Break](./LeetCode/Medium/Word%20Break) | [LeetCode](https://leetcode.com/problems/word-break/) | Medium | 17 Dec 2026 | 10:00 am |
 | 101 | [Tenth Line](./LeetCode/Easy/Tenth%20Line) | [LeetCode](https://leetcode.com/problems/tenth-line/) | Easy | 17 Dec 2026 | 10:02 am |
 | 102 | [Longest Common Subsequence](./LeetCode/Medium/Longest%20Common%20Subsequence) | [LeetCode](https://leetcode.com/problems/longest-common-subsequence/) | Medium | 17 Dec 2026 | 10:33 am |
+| 103 | [Shortest Common Supersequence ](./LeetCode/Hard/Shortest%20Common%20Supersequence%20) | [LeetCode](https://leetcode.com/problems/shortest-common-supersequence/) | Hard | 17 Dec 2026 | 11:54 am |

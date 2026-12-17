@@ -1,13 +1,13 @@
 {
-  "totalSolved": 102,
+  "totalSolved": 103,
   "currentStreak": 4,
   "maxStreak": 6,
   "lastSyncDate": "2026-12-17",
-  "todayCount": 7,
+  "todayCount": 8,
   "difficultyCounts": {
     "easy": 39,
     "medium": 50,
-    "hard": 13,
+    "hard": 14,
     "basic": 0
   },
   "syncedProblems": {
@@ -112,7 +112,8 @@
     "LeetCode_Maximum_Length_of_Repeated_Subarray": true,
     "LeetCode_Word_Break": true,
     "LeetCode_Tenth_Line": true,
-    "LeetCode_Longest_Common_Subsequence": true
+    "LeetCode_Longest_Common_Subsequence": true,
+    "LeetCode_Shortest_Common_Supersequence_": true
   },
   "activityHistory": {
     "2026-11-25": 14,
@@ -126,7 +127,7 @@
     "2026-12-14": 1,
     "2026-12-15": 8,
     "2026-12-16": 6,
-    "2026-12-17": 7
+    "2026-12-17": 8
   },
   "todayProblems": [
     "Unique Paths II",
@@ -135,6 +136,7 @@
     "Maximum Length of Repeated Subarray",
     "Word Break",
     "Tenth Line",
-    "Longest Common Subsequence"
+    "Longest Common Subsequence",
+    "Shortest Common Supersequence "
   ]
 }
