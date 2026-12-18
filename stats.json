@@ -1,12 +1,12 @@
 {
-  "totalSolved": 107,
-  "currentStreak": 4,
+  "totalSolved": 108,
+  "currentStreak": 5,
   "maxStreak": 6,
-  "lastSyncDate": "2026-12-17",
-  "todayCount": 12,
+  "lastSyncDate": "2026-12-18",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 39,
-    "medium": 53,
+    "medium": 54,
     "hard": 15,
     "basic": 0
   },
@@ -117,7 +117,8 @@
     "LeetCode_Edit_Distance": true,
     "LeetCode_Maximal_Square": true,
     "LeetCode_Count_Square_Submatrices_with_All_Ones": true,
-    "LeetCode_Number_of_Ways_to_Earn_Points": true
+    "LeetCode_Number_of_Ways_to_Earn_Points": true,
+    "LeetCode_Domino_and_Tromino_Tiling": true
   },
   "activityHistory": {
     "2026-11-25": 14,
@@ -131,20 +132,10 @@
     "2026-12-14": 1,
     "2026-12-15": 8,
     "2026-12-16": 6,
-    "2026-12-17": 12
+    "2026-12-17": 12,
+    "2026-12-18": 1
   },
   "todayProblems": [
-    "Unique Paths II",
-    "Triangle",
-    "Is Subsequence",
-    "Maximum Length of Repeated Subarray",
-    "Word Break",
-    "Tenth Line",
-    "Longest Common Subsequence",
-    "Shortest Common Supersequence ",
-    "Edit Distance",
-    "Maximal Square",
-    "Count Square Submatrices with All Ones",
-    "Number of Ways to Earn Points"
+    "Domino and Tromino Tiling"
   ]
 }
