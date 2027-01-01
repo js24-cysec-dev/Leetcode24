@@ -1,13 +1,13 @@
 {
-  "totalSolved": 109,
-  "currentStreak": 6,
+  "totalSolved": 110,
+  "currentStreak": 1,
   "maxStreak": 6,
-  "lastSyncDate": "2026-12-19",
+  "lastSyncDate": "2027-01-01",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 39,
     "medium": 55,
-    "hard": 15,
+    "hard": 16,
     "basic": 0
   },
   "syncedProblems": {
@@ -119,7 +119,8 @@
     "LeetCode_Count_Square_Submatrices_with_All_Ones": true,
     "LeetCode_Number_of_Ways_to_Earn_Points": true,
     "LeetCode_Domino_and_Tromino_Tiling": true,
-    "LeetCode_Longest_Palindromic_Subsequence": true
+    "LeetCode_Longest_Palindromic_Subsequence": true,
+    "LeetCode_Burst_Balloons": true
   },
   "activityHistory": {
     "2026-11-25": 14,
@@ -135,9 +136,10 @@
     "2026-12-16": 6,
     "2026-12-17": 12,
     "2026-12-18": 1,
-    "2026-12-19": 1
+    "2026-12-19": 1,
+    "2027-01-01": 1
   },
   "todayProblems": [
-    "Longest Palindromic Subsequence"
+    "Burst Balloons"
   ]
 }
