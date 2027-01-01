@@ -1,13 +1,13 @@
 {
-  "totalSolved": 111,
+  "totalSolved": 112,
   "currentStreak": 1,
   "maxStreak": 6,
   "lastSyncDate": "2027-01-01",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 39,
     "medium": 55,
-    "hard": 17,
+    "hard": 18,
     "basic": 0
   },
   "syncedProblems": {
@@ -121,7 +121,8 @@
     "LeetCode_Domino_and_Tromino_Tiling": true,
     "LeetCode_Longest_Palindromic_Subsequence": true,
     "LeetCode_Burst_Balloons": true,
-    "LeetCode_Distinct_Subsequences": true
+    "LeetCode_Distinct_Subsequences": true,
+    "LeetCode_Department_Top_Three_Salaries": true
   },
   "activityHistory": {
     "2026-11-25": 14,
@@ -138,10 +139,11 @@
     "2026-12-17": 12,
     "2026-12-18": 1,
     "2026-12-19": 1,
-    "2027-01-01": 2
+    "2027-01-01": 3
   },
   "todayProblems": [
     "Burst Balloons",
-    "Distinct Subsequences"
+    "Distinct Subsequences",
+    "Department Top Three Salaries"
   ]
 }

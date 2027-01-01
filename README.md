@@ -111,3 +111,4 @@
 | 109 | [Longest Palindromic Subsequence](./LeetCode/Medium/Longest%20Palindromic%20Subsequence) | [LeetCode](https://leetcode.com/problems/longest-palindromic-subsequence/) | Medium | 19 Dec 2026 | 12:56 pm |
 | 110 | [Burst Balloons](./LeetCode/Hard/Burst%20Balloons) | [LeetCode](https://leetcode.com/problems/burst-balloons/) | Hard | 01 Jan 2027 | 02:23 pm |
 | 111 | [Distinct Subsequences](./LeetCode/Hard/Distinct%20Subsequences) | [LeetCode](https://leetcode.com/problems/distinct-subsequences/) | Hard | 01 Jan 2027 | 02:49 pm |
+| 112 | [Department Top Three Salaries](./LeetCode/Hard/Department%20Top%20Three%20Salaries) | [LeetCode](https://leetcode.com/problems/department-top-three-salaries/) | Hard | 01 Jan 2027 | 07:35 pm |
