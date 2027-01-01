@@ -1,13 +1,13 @@
 {
-  "totalSolved": 110,
+  "totalSolved": 111,
   "currentStreak": 1,
   "maxStreak": 6,
   "lastSyncDate": "2027-01-01",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 39,
     "medium": 55,
-    "hard": 16,
+    "hard": 17,
     "basic": 0
   },
   "syncedProblems": {
@@ -120,7 +120,8 @@
     "LeetCode_Number_of_Ways_to_Earn_Points": true,
     "LeetCode_Domino_and_Tromino_Tiling": true,
     "LeetCode_Longest_Palindromic_Subsequence": true,
-    "LeetCode_Burst_Balloons": true
+    "LeetCode_Burst_Balloons": true,
+    "LeetCode_Distinct_Subsequences": true
   },
   "activityHistory": {
     "2026-11-25": 14,
@@ -137,9 +138,10 @@
     "2026-12-17": 12,
     "2026-12-18": 1,
     "2026-12-19": 1,
-    "2027-01-01": 1
+    "2027-01-01": 2
   },
   "todayProblems": [
-    "Burst Balloons"
+    "Burst Balloons",
+    "Distinct Subsequences"
   ]
 }

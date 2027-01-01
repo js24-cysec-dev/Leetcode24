@@ -110,3 +110,4 @@
 | 108 | [Domino and Tromino Tiling](./LeetCode/Medium/Domino%20and%20Tromino%20Tiling) | [LeetCode](https://leetcode.com/problems/domino-and-tromino-tiling/) | Medium | 18 Dec 2026 | 03:28 pm |
 | 109 | [Longest Palindromic Subsequence](./LeetCode/Medium/Longest%20Palindromic%20Subsequence) | [LeetCode](https://leetcode.com/problems/longest-palindromic-subsequence/) | Medium | 19 Dec 2026 | 12:56 pm |
 | 110 | [Burst Balloons](./LeetCode/Hard/Burst%20Balloons) | [LeetCode](https://leetcode.com/problems/burst-balloons/) | Hard | 01 Jan 2027 | 02:23 pm |
+| 111 | [Distinct Subsequences](./LeetCode/Hard/Distinct%20Subsequences) | [LeetCode](https://leetcode.com/problems/distinct-subsequences/) | Hard | 01 Jan 2027 | 02:49 pm |
