@@ -114,3 +114,4 @@
 | 112 | [Department Top Three Salaries](./LeetCode/Hard/Department%20Top%20Three%20Salaries) | [LeetCode](https://leetcode.com/problems/department-top-three-salaries/) | Hard | 01 Jan 2027 | 07:35 pm |
 | 113 | [Letter Combinations of a Phone Number](./LeetCode/Medium/Letter%20Combinations%20of%20a%20Phone%20Number) | [LeetCode](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | 02 Jan 2027 | 11:06 am |
 | 114 | [Permutations](./LeetCode/Medium/Permutations) | [LeetCode](https://leetcode.com/problems/permutations/) | Medium | 02 Jan 2027 | 11:40 am |
+| 115 | [Generate Parentheses](./LeetCode/Medium/Generate%20Parentheses) | [LeetCode](https://leetcode.com/problems/generate-parentheses/) | Medium | 02 Jan 2027 | 12:28 pm |

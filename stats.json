@@ -1,12 +1,12 @@
 {
-  "totalSolved": 114,
+  "totalSolved": 115,
   "currentStreak": 2,
   "maxStreak": 6,
   "lastSyncDate": "2027-01-02",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 39,
-    "medium": 57,
+    "medium": 58,
     "hard": 18,
     "basic": 0
   },
@@ -124,7 +124,8 @@
     "LeetCode_Distinct_Subsequences": true,
     "LeetCode_Department_Top_Three_Salaries": true,
     "LeetCode_Letter_Combinations_of_a_Phone_Number": true,
-    "LeetCode_Permutations": true
+    "LeetCode_Permutations": true,
+    "LeetCode_Generate_Parentheses": true
   },
   "activityHistory": {
     "2026-11-25": 14,
@@ -142,10 +143,11 @@
     "2026-12-18": 1,
     "2026-12-19": 1,
     "2027-01-01": 3,
-    "2027-01-02": 2
+    "2027-01-02": 3
   },
   "todayProblems": [
     "Letter Combinations of a Phone Number",
-    "Permutations"
+    "Permutations",
+    "Generate Parentheses"
   ]
 }
