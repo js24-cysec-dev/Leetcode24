@@ -112,3 +112,4 @@
 | 110 | [Burst Balloons](./LeetCode/Hard/Burst%20Balloons) | [LeetCode](https://leetcode.com/problems/burst-balloons/) | Hard | 01 Jan 2027 | 02:23 pm |
 | 111 | [Distinct Subsequences](./LeetCode/Hard/Distinct%20Subsequences) | [LeetCode](https://leetcode.com/problems/distinct-subsequences/) | Hard | 01 Jan 2027 | 02:49 pm |
 | 112 | [Department Top Three Salaries](./LeetCode/Hard/Department%20Top%20Three%20Salaries) | [LeetCode](https://leetcode.com/problems/department-top-three-salaries/) | Hard | 01 Jan 2027 | 07:35 pm |
+| 113 | [Letter Combinations of a Phone Number](./LeetCode/Medium/Letter%20Combinations%20of%20a%20Phone%20Number) | [LeetCode](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | Medium | 02 Jan 2027 | 11:06 am |
